@@ -21,7 +21,7 @@ The deployed HTTP origin returned 200 for the homepage, a feature, a guide, an i
 
 ## Learning loop
 
-The Codex heartbeat `FamilyBoard 上線與成效巡檢` runs daily at 09:15 Asia/Taipei. The repository workflow `FamilyBoard Live Health` checks live availability twice per hour. GSC query/page data must remain marked unavailable until ownership, sitemap processing and actual impressions exist.
+The Codex heartbeat `FamilyBoard 上線與成效巡檢` runs daily at 09:15 Asia/Taipei. The scheduled `FamilyBoard Live Health` workflow was removed on 2026-12-11 because familyboard.win was repurposed; `npm run monitor:live` still runs the same check by hand. GSC query/page data must remain marked unavailable until ownership, sitemap processing and actual impressions exist.
 
 ## IndexNow discovery
 
